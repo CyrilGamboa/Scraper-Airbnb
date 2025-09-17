@@ -1,0 +1,15 @@
+# Environnements
+.venv/
+__pycache__/
+*.pyc
+
+# Données locales
+data/
+outputs/
+Old/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
